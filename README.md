@@ -257,7 +257,7 @@ The goal is to determine whether adaptive interfaces improve task completion rat
 ## Repository Structure
 
 ```text
-InterfaceFlux-IS492/
+InterfaceFlux/
 ├── README.md
 ├── DESIGN_SPEC.md
 ├── app/                      # Checkpoint 3 application (FastAPI + SQLite + Groq)
@@ -398,7 +398,7 @@ The goal for Checkpoint 3 is not simply to make InterfaceFlux more autonomous. I
 ## Checkpoint 3 — Implemented System and Results
 
 **Implementation snapshot:** November 6, 2026  
-**Branch:** `live_demo` · **Run it:** see [app/INSTALL.md](app/INSTALL.md)
+**Branch:** `main` · **Run it:** see [app/INSTALL.md](app/INSTALL.md)
 
 Checkpoint 3 turned InterfaceFlux from a goal-adaptive interface concept into an integrated, source-grounded student-services portal. Live generative AI interprets the student's goal; deterministic rules combine a synthetic student record with quoted UIUC sources; the page shows what matters for that student and where to check anything it can't verify; and consequential actions need explicit confirmation.
 

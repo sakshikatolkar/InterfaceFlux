@@ -1,0 +1,13 @@
+task_id,task,condition,n,success_pct,mean_time_seconds
+T1,T1 Schedule planning,University pages,10,80.0,244.4
+T2,T2 Degree contribution,University pages,10,70.0,269.6
+T3,T3 Registration holds,University pages,10,90.0,179.5
+T4,T4 Course and career fit,University pages,10,60.0,209.9
+T1,T1 Schedule planning,General chatbot,10,50.0,162.5
+T2,T2 Degree contribution,General chatbot,10,80.0,152.2
+T3,T3 Registration holds,General chatbot,10,80.0,148.0
+T4,T4 Course and career fit,General chatbot,10,90.0,128.4
+T1,T1 Schedule planning,InterfaceFlux,10,100,128.3
+T2,T2 Degree contribution,InterfaceFlux,10,100,132.0
+T3,T3 Registration holds,InterfaceFlux,10,100,114.8
+T4,T4 Course and career fit,InterfaceFlux,10,100,114.3

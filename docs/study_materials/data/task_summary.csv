@@ -1,0 +1,4 @@
+condition,n_tasks,task_success_pct,mean_time_seconds,median_time_seconds,time_limit_hits,total_errors,total_unsupported_claims,source_check_pct,mean_task_confidence_1_5
+University pages,40,75.0,225.8,233.5,6,38,3,90.0,3.73
+General chatbot,40,75.0,147.8,144.0,0,28,31,27.5,3.92
+InterfaceFlux,40,100,122.3,124.0,0,2,1,77.5,4.12

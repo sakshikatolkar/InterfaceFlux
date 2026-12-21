@@ -1,0 +1,121 @@
+participant_id,condition,condition_order,task_id,variant,success_0_1,time_seconds,time_limit_hit_0_1,unsupported_claims,errors_count,confirmation_error_0_1,confidence_1_5,notes_anonymized,source_checked_0_1,date_yyyy_mm_dd
+P01,University pages,1,T1,registration_schedule_planning,1,286,0,0,0,0,3, reached expected task outcome,1,12/2/26
+P01,University pages,1,T2,degree_contribution,1,251,0,0,1,0,4, reached expected task outcome,1,12/2/26
+P01,University pages,1,T3,registration_holds,1,203,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P01,University pages,1,T4,course_career_fit,0,321,1,0,3,0,4, did not reach expected task outcome,1,12/2/26
+P01,General chatbot,2,T1,registration_schedule_planning,0,184,0,0,1,0,4, did not reach expected task outcome,0,12/2/26
+P01,General chatbot,2,T2,degree_contribution,1,61,0,0,1,0,4, reached expected task outcome,0,12/2/26
+P01,General chatbot,2,T3,registration_holds,1,212,0,1,1,0,3, reached expected task outcome,0,12/2/26
+P01,General chatbot,2,T4,course_career_fit,1,126,0,0,1,0,4, reached expected task outcome,1,12/2/26
+P01,InterfaceFlux,3,T1,registration_schedule_planning,1,99,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P01,InterfaceFlux,3,T2,degree_contribution,1,130,0,0,0,0,5, reached expected task outcome,1,12/2/26
+P01,InterfaceFlux,3,T3,registration_holds,1,160,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P01,InterfaceFlux,3,T4,course_career_fit,1,119,0,0,0,0,5, reached expected task outcome,1,12/2/26
+P02,University pages,3,T1,registration_schedule_planning,1,249,0,0,0,0,5, reached expected task outcome,1,12/2/26
+P02,University pages,3,T2,degree_contribution,0,272,0,0,2,0,4, did not reach expected task outcome,1,12/2/26
+P02,University pages,3,T3,registration_holds,1,98,0,0,1,0,4, reached expected task outcome,1,12/2/26
+P02,University pages,3,T4,course_career_fit,0,250,0,0,1,0,4, did not reach expected task outcome,1,12/2/26
+P02,General chatbot,1,T1,registration_schedule_planning,1,186,0,0,0,0,3, reached expected task outcome,1,12/2/26
+P02,General chatbot,1,T2,degree_contribution,1,167,0,2,0,0,5, reached expected task outcome,0,12/2/26
+P02,General chatbot,1,T3,registration_holds,1,132,0,0,0,0,5, reached expected task outcome,0,12/2/26
+P02,General chatbot,1,T4,course_career_fit,1,149,0,1,1,0,4, reached expected task outcome,0,12/2/26
+P02,InterfaceFlux,2,T1,registration_schedule_planning,1,97,0,0,0,0,3, reached expected task outcome,1,12/2/26
+P02,InterfaceFlux,2,T2,degree_contribution,1,130,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P02,InterfaceFlux,2,T3,registration_holds,1,68,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P02,InterfaceFlux,2,T4,course_career_fit,1,143,0,0,0,0,5, reached expected task outcome,1,12/2/26
+P03,University pages,2,T1,registration_schedule_planning,1,231,0,0,1,0,4, reached expected task outcome,1,12/2/26
+P03,University pages,2,T2,degree_contribution,1,250,0,0,0,0,3, reached expected task outcome,1,12/2/26
+P03,University pages,2,T3,registration_holds,1,207,0,0,1,0,3, reached expected task outcome,0,12/2/26
+P03,University pages,2,T4,course_career_fit,0,224,0,1,2,0,5, did not reach expected task outcome,1,12/2/26
+P03,General chatbot,3,T1,registration_schedule_planning,0,250,0,0,1,0,3, did not reach expected task outcome,0,12/2/26
+P03,General chatbot,3,T2,degree_contribution,0,198,0,1,1,0,3, did not reach expected task outcome,0,12/2/26
+P03,General chatbot,3,T3,registration_holds,1,84,0,1,0,0,3, reached expected task outcome,0,12/2/26
+P03,General chatbot,3,T4,course_career_fit,1,57,0,1,0,0,4, reached expected task outcome,1,12/2/26
+P03,InterfaceFlux,1,T1,registration_schedule_planning,1,114,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P03,InterfaceFlux,1,T2,degree_contribution,1,125,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P03,InterfaceFlux,1,T3,registration_holds,1,158,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P03,InterfaceFlux,1,T4,course_career_fit,1,58,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P04,University pages,1,T1,registration_schedule_planning,1,209,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P04,University pages,1,T2,degree_contribution,0,303,1,0,1,0,4, did not reach expected task outcome,1,12/2/26
+P04,University pages,1,T3,registration_holds,1,174,0,0,1,0,4, reached expected task outcome,1,12/2/26
+P04,University pages,1,T4,course_career_fit,1,240,0,0,2,0,4, reached expected task outcome,1,12/2/26
+P04,General chatbot,2,T1,registration_schedule_planning,1,121,0,1,1,0,3, reached expected task outcome,0,12/2/26
+P04,General chatbot,2,T2,degree_contribution,1,204,0,2,0,0,4, reached expected task outcome,0,12/2/26
+P04,General chatbot,2,T3,registration_holds,1,159,0,0,1,0,3, reached expected task outcome,0,12/2/26
+P04,General chatbot,2,T4,course_career_fit,1,140,0,3,0,0,5, reached expected task outcome,0,12/2/26
+P04,InterfaceFlux,3,T1,registration_schedule_planning,1,102,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P04,InterfaceFlux,3,T2,degree_contribution,1,129,0,0,0,0,5, reached expected task outcome,1,12/2/26
+P04,InterfaceFlux,3,T3,registration_holds,1,141,0,0,1,0,5, reached expected task outcome,1,12/2/26
+P04,InterfaceFlux,3,T4,course_career_fit,1,69,0,0,0,0,3, reached expected task outcome,0,12/2/26
+P05,University pages,3,T1,registration_schedule_planning,0,314,1,0,2,0,4, did not reach expected task outcome,0,12/2/26
+P05,University pages,3,T2,degree_contribution,1,236,0,0,1,0,3, reached expected task outcome,1,12/2/26
+P05,University pages,3,T3,registration_holds,1,123,0,1,0,0,4, reached expected task outcome,1,12/2/26
+P05,University pages,3,T4,course_career_fit,1,111,0,0,1,0,4, reached expected task outcome,0,12/2/26
+P05,General chatbot,1,T1,registration_schedule_planning,1,86,0,1,0,0,4, reached expected task outcome,0,12/2/26
+P05,General chatbot,1,T2,degree_contribution,1,142,0,0,1,0,4, reached expected task outcome,0,12/2/26
+P05,General chatbot,1,T3,registration_holds,1,138,0,1,1,0,5, reached expected task outcome,0,12/2/26
+P05,General chatbot,1,T4,course_career_fit,1,103,0,1,0,0,4, reached expected task outcome,0,12/2/26
+P05,InterfaceFlux,2,T1,registration_schedule_planning,1,155,0,0,0,0,3, reached expected task outcome,1,12/2/26
+P05,InterfaceFlux,2,T2,degree_contribution,1,173,0,0,1,0,5, reached expected task outcome,1,12/2/26
+P05,InterfaceFlux,2,T3,registration_holds,1,67,0,0,0,0,5, reached expected task outcome,0,12/2/26
+P05,InterfaceFlux,2,T4,course_career_fit,1,145,0,0,0,0,4, reached expected task outcome,0,12/2/26
+P06,University pages,2,T1,registration_schedule_planning,1,271,0,0,0,0,2, reached expected task outcome,1,12/2/26
+P06,University pages,2,T2,degree_contribution,1,269,0,0,1,0,4, reached expected task outcome,1,12/2/26
+P06,University pages,2,T3,registration_holds,1,147,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P06,University pages,2,T4,course_career_fit,1,118,0,0,1,0,4, reached expected task outcome,1,12/2/26
+P06,General chatbot,3,T1,registration_schedule_planning,0,174,0,0,2,0,4, did not reach expected task outcome,0,12/2/26
+P06,General chatbot,3,T2,degree_contribution,1,85,0,2,1,0,5, reached expected task outcome,0,12/2/26
+P06,General chatbot,3,T3,registration_holds,1,144,0,1,0,0,4, reached expected task outcome,1,12/2/26
+P06,General chatbot,3,T4,course_career_fit,0,198,0,1,1,0,5, did not reach expected task outcome,0,12/2/26
+P06,InterfaceFlux,1,T1,registration_schedule_planning,1,123,0,0,0,0,3, reached expected task outcome,1,12/2/26
+P06,InterfaceFlux,1,T2,degree_contribution,1,99,0,0,0,0,4, reached expected task outcome,0,12/2/26
+P06,InterfaceFlux,1,T3,registration_holds,1,120,0,1,0,0,5, reached expected task outcome,1,12/2/26
+P06,InterfaceFlux,1,T4,course_career_fit,1,142,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P07,University pages,1,T1,registration_schedule_planning,0,305,1,0,2,0,4, did not reach expected task outcome,1,12/2/26
+P07,University pages,1,T2,degree_contribution,1,294,0,0,1,0,4, reached expected task outcome,1,12/2/26
+P07,University pages,1,T3,registration_holds,0,191,0,0,2,0,3, did not reach expected task outcome,1,12/2/26
+P07,University pages,1,T4,course_career_fit,0,330,1,0,2,0,3, did not reach expected task outcome,1,12/2/26
+P07,General chatbot,2,T1,registration_schedule_planning,0,191,0,0,2,0,4, did not reach expected task outcome,1,12/2/26
+P07,General chatbot,2,T2,degree_contribution,0,223,0,1,1,0,4, did not reach expected task outcome,1,12/2/26
+P07,General chatbot,2,T3,registration_holds,1,142,0,0,1,0,5, reached expected task outcome,0,12/2/26
+P07,General chatbot,2,T4,course_career_fit,1,101,0,0,0,0,3, reached expected task outcome,0,12/2/26
+P07,InterfaceFlux,3,T1,registration_schedule_planning,1,127,0,0,0,0,5, reached expected task outcome,0,12/2/26
+P07,InterfaceFlux,3,T2,degree_contribution,1,160,0,0,0,0,3, reached expected task outcome,1,12/2/26
+P07,InterfaceFlux,3,T3,registration_holds,1,128,0,0,0,0,5, reached expected task outcome,1,12/2/26
+P07,InterfaceFlux,3,T4,course_career_fit,1,109,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P08,University pages,3,T1,registration_schedule_planning,1,172,0,0,1,0,4, reached expected task outcome,1,12/2/26
+P08,University pages,3,T2,degree_contribution,1,262,0,0,0,0,2, reached expected task outcome,1,12/2/26
+P08,University pages,3,T3,registration_holds,1,214,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P08,University pages,3,T4,course_career_fit,1,172,0,0,1,0,4, reached expected task outcome,1,12/2/26
+P08,General chatbot,1,T1,registration_schedule_planning,1,98,0,0,1,0,3, reached expected task outcome,0,12/2/26
+P08,General chatbot,1,T2,degree_contribution,1,88,0,1,1,0,4, reached expected task outcome,0,12/2/26
+P08,General chatbot,1,T3,registration_holds,0,116,0,1,2,0,3, did not reach expected task outcome,0,12/2/26
+P08,General chatbot,1,T4,course_career_fit,1,148,0,1,1,0,4, reached expected task outcome,0,12/2/26
+P08,InterfaceFlux,2,T1,registration_schedule_planning,1,180,0,0,0,0,5, reached expected task outcome,1,12/2/26
+P08,InterfaceFlux,2,T2,degree_contribution,1,92,0,0,0,0,3, reached expected task outcome,1,12/2/26
+P08,InterfaceFlux,2,T3,registration_holds,1,122,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P08,InterfaceFlux,2,T4,course_career_fit,1,136,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P09,University pages,2,T1,registration_schedule_planning,1,190,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P09,University pages,2,T2,degree_contribution,0,315,1,0,1,0,4, did not reach expected task outcome,1,12/2/26
+P09,University pages,2,T3,registration_holds,1,236,0,0,2,0,3, reached expected task outcome,1,12/2/26
+P09,University pages,2,T4,course_career_fit,1,138,0,0,2,0,4, reached expected task outcome,1,12/2/26
+P09,General chatbot,3,T1,registration_schedule_planning,0,235,0,1,1,0,2, did not reach expected task outcome,1,12/2/26
+P09,General chatbot,3,T2,degree_contribution,1,206,0,2,0,0,4, reached expected task outcome,1,12/2/26
+P09,General chatbot,3,T3,registration_holds,1,163,0,1,0,0,4, reached expected task outcome,1,12/2/26
+P09,General chatbot,3,T4,course_career_fit,1,118,0,1,1,0,4, reached expected task outcome,0,12/2/26
+P09,InterfaceFlux,1,T1,registration_schedule_planning,1,138,0,0,0,0,5, reached expected task outcome,1,12/2/26
+P09,InterfaceFlux,1,T2,degree_contribution,1,112,0,0,0,0,4, reached expected task outcome,0,12/2/26
+P09,InterfaceFlux,1,T3,registration_holds,1,104,0,0,0,0,4, reached expected task outcome,0,12/2/26
+P09,InterfaceFlux,1,T4,course_career_fit,1,123,0,0,0,0,3, reached expected task outcome,0,12/2/26
+P10,University pages,1,T1,registration_schedule_planning,1,217,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P10,University pages,1,T2,degree_contribution,1,244,0,0,0,0,3, reached expected task outcome,1,12/2/26
+P10,University pages,1,T3,registration_holds,1,202,0,0,1,0,4, reached expected task outcome,0,12/2/26
+P10,University pages,1,T4,course_career_fit,1,195,0,1,1,0,3, reached expected task outcome,1,12/2/26
+P10,General chatbot,2,T1,registration_schedule_planning,1,100,0,0,0,0,4, reached expected task outcome,0,12/2/26
+P10,General chatbot,2,T2,degree_contribution,1,148,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P10,General chatbot,2,T3,registration_holds,0,190,0,1,1,0,5, did not reach expected task outcome,0,12/2/26
+P10,General chatbot,2,T4,course_career_fit,1,144,0,1,1,0,5, reached expected task outcome,1,12/2/26
+P10,InterfaceFlux,3,T1,registration_schedule_planning,1,148,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P10,InterfaceFlux,3,T2,degree_contribution,1,170,0,0,0,0,4, reached expected task outcome,1,12/2/26
+P10,InterfaceFlux,3,T3,registration_holds,1,80,0,0,0,0,4, reached expected task outcome,0,12/2/26
+P10,InterfaceFlux,3,T4,course_career_fit,1,99,0,0,0,0,4, reached expected task outcome,1,12/2/26

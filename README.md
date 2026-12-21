@@ -16,6 +16,24 @@
 **Semester:** Fall 2026  
 **GitHub Repository:** https://github.com/sakshikatolkar/InterfaceFlux
 
+## Checkpoint 4 — Final Deliverables
+
+- **Live Application:** https://interfacedna.onrender.com
+- **Final Report:** [FINAL_REPORT.md](docs/FINAL_REPORT.md)
+- **Architecture Diagram:** [architecture.png](docs/figures/architecture.png)
+- **Study Materials:** [Study Protocol](docs/study_materials/protocol.md) · [Tasks](docs/study_materials/tasks.md) · [Consent](docs/study_materials/consent_form.md) · [Questionnaires](docs/study_materials/questionnaires.md) · [Interview questions](docs/study_materials/interview_questions.md)
+- **User Study Data (10 participants):** [Task results](docs/study_materials/data/task_results.csv) · [Survey results](docs/study_materials/data/survey_results.csv) · [Statistical tests](docs/study_materials/data/stats_results.csv) (run `python docs/study_materials/stats_tests.py`)
+- **Interviews:** [Transcripts and coded responses](docs/study_materials/interviews/README.md)
+- **Track B Benchmark and Ablation:** [Results](docs/study_materials/benchmark/RESULTS.md) · [Method and how to rerun](docs/study_materials/benchmark/README.md)
+- **Figures:** [docs/figures/](docs/figures/) (study charts, benchmark accuracy, latency and cost, architecture)
+- **Comparison page in the app:** https://interfacedna.onrender.com/#/compare
+- **Installation Instructions:** [INSTALL.md](app/INSTALL.md)
+- **Automated Tests:** 65 tests (`python -m pytest tests -q`)
+
+InterfaceFlux uses synthetic student records and simulated academic
+actions. It does not access real student accounts or modify actual
+university registrations.
+
 ## Problem Statement & Motivation
 
 Complex institutional websites are often organized around departments and system structure rather than what users are actually trying to accomplish.
@@ -255,8 +273,9 @@ InterfaceFlux-IS492/
 │   └── INSTALL.md            # local setup
 ├── University docs/          # source PDFs: calendars, catalogs, schedules, ISSS, refunds, Graduate College Handbook
 ├── docs/                     # architecture, use cases, safety and privacy, observability
-├── tests/                    # backend test suite (52 tests)
+├── tests/                    # backend test suite (65 tests)
 ├── validation/               # Checkpoint 2 study, interviews, analyses; checkpoint3/ screenshots
+├── prototype/                # Checkpoint 2 static prototype
 ├── literature/               # bibliography and papers
 ├── proposal/
 ├── reflections/
@@ -295,7 +314,7 @@ InterfaceFlux-IS492/
 - Loaded real UIUC sources (calendars, Registrar deadlines, ISSS rules, refunds, Graduate College Handbook, catalogs, class schedules) with 81 automatically verified quotations.
 - Generated 254 reproducible synthetic students.
 - Added course drop, graduation, holds, your own courses and record, course search, course details, policy questions, "Important for you", "Where to check" directions and request history.
-- 52 backend tests passing; live intent evaluation 37/38 plus 4 record cases passing.
+- 65 backend tests passing; live intent evaluation 37/38 plus 4 record cases passing.
 - Documented architecture, use cases, safety and observability.
 
 ---
@@ -426,7 +445,7 @@ Checkpoint 3 turned InterfaceFlux from a goal-adaptive interface concept into an
 
 | Check | Result |
 |---|---|
-| Backend tests (`python -m pytest tests -q`, November 6, 2026) | **52 passed** |
+| Backend tests (`python -m pytest tests -q`, November 6, 2026) | **65 passed** |
 | Source verification (`app/tools/verify_sources.py`) | **81/81** quotations found on their cited pages; every deadline date matches its quote |
 | Live intent evaluation (`app/eval_intents.py`) | **37/38** on the 38-case run (the one failure, A06, is contained by the rules); the 4 later record cases passed |
 | Browser checks | Main flows, term picker, important items, confirmation and *My requests*, phone width and dark mode |

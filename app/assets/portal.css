@@ -1,15 +1,17 @@
 
 :root {
-  --bg: #f4f5f7;
+  --bg: #f5f6f8;
   --surface: #ffffff;
   --surface-2: #f8f9fb;
   --ink: #18212d;
   --muted: #586373;
   --line: #dde2e8;
-  --brand: #1e3a5c;
+  --brand: #13294b;
   --brand-ink: #ffffff;
-  --accent: #0e7c74;
-  --accent-soft: #e3f3f1;
+  --accent: #c84113;
+  --accent-ink: #ffffff;
+  --illini-orange: #ff5f05;
+  --accent-soft: #fef4ee;
   --ok: #17803d;
   --ok-soft: #e7f5ec;
   --info: #1f5fbf;
@@ -29,15 +31,16 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0f141b;
-    --surface: #171e27;
-    --surface-2: #1c2530;
+    --bg: #0b1426;
+    --surface: #13203a;
+    --surface-2: #182844;
     --ink: #e8edf3;
-    --muted: #a3afbd;
-    --line: #2b3643;
-    --brand: #233f63;
-    --accent: #4cc3b7;
-    --accent-soft: #15302e;
+    --muted: #a7b3c6;
+    --line: #2a3b5a;
+    --brand: #13294b;
+    --accent: #ff7f41;
+    --accent-ink: #13294b;
+    --accent-soft: #33190d;
     --ok: #5fcf86;
     --ok-soft: #14291c;
     --info: #7fb0f5;
@@ -47,22 +50,23 @@
     --block: #f2867b;
     --block-soft: #331815;
     --unknown: #a3afbd;
-    --unknown-soft: #222b36;
+    --unknown-soft: #1f2d48;
     --shadow: none;
     color-scheme: dark;
   }
 }
 
 :root[data-theme="dark"] {
-  --bg: #0f141b;
-  --surface: #171e27;
-  --surface-2: #1c2530;
+  --bg: #0b1426;
+  --surface: #13203a;
+  --surface-2: #182844;
   --ink: #e8edf3;
-  --muted: #a3afbd;
-  --line: #2b3643;
-  --brand: #233f63;
-  --accent: #4cc3b7;
-  --accent-soft: #15302e;
+  --muted: #a7b3c6;
+  --line: #2a3b5a;
+  --brand: #13294b;
+  --accent: #ff7f41;
+  --accent-ink: #13294b;
+  --accent-soft: #33190d;
   --ok: #5fcf86;
   --ok-soft: #14291c;
   --info: #7fb0f5;
@@ -72,7 +76,7 @@
   --block: #f2867b;
   --block-soft: #331815;
   --unknown: #a3afbd;
-  --unknown-soft: #222b36;
+  --unknown-soft: #1f2d48;
   --shadow: none;
   color-scheme: dark;
 }
@@ -125,7 +129,7 @@ code { font-size: 13px; }
 /* Header */
 
 .utility {
-  background: #0f1f33;
+  background: #0c1a30;
   color: #c9d4e2;
   font-size: 12px;
 }
@@ -141,6 +145,7 @@ code { font-size: 13px; }
 .masthead {
   background: var(--brand);
   color: var(--brand-ink);
+  border-bottom: 4px solid var(--illini-orange);
 }
 
 .masthead-inner {
@@ -164,7 +169,7 @@ code { font-size: 13px; }
 
 .brand-mark path {
   fill: none;
-  stroke: #8fe0d6;
+  stroke: var(--illini-orange);
   stroke-width: 2.2;
   stroke-linecap: round;
 }
@@ -216,7 +221,7 @@ code { font-size: 13px; }
 .whoami button {
   background: none;
   border: 0;
-  color: #8fe0d6;
+  color: var(--illini-orange);
   cursor: pointer;
   padding: 0;
   font: inherit;
@@ -398,7 +403,7 @@ main {
 }
 
 .hero {
-  background: linear-gradient(135deg, var(--brand), #2c5a86);
+  background: linear-gradient(135deg, var(--brand), #1d58a7);
   color: #fff;
   border-radius: var(--radius);
   padding: 30px;
@@ -443,7 +448,7 @@ main {
 
 .btn.primary {
   background: var(--accent);
-  color: #fff;
+  color: var(--accent-ink);
 }
 
 .btn.primary:hover { filter: brightness(1.07); }
@@ -942,14 +947,14 @@ blockquote {
 /* Footer */
 
 .footer {
-  background: #0f1f33;
+  background: #0c1a30;
   color: #c9d4e2;
   font-size: 14px;
   padding: 34px 0 0;
   margin-top: 10px;
 }
 
-.footer a { color: #8fe0d6; }
+.footer a { color: var(--illini-orange); }
 .footer p { margin: 0 0 8px; }
 
 .footer-grid {

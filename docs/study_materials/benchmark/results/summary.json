@@ -1,0 +1,133 @@
+{
+ "summary": {
+  "llm_only": {
+   "n": 36,
+   "accuracy": 0.3333333333333333,
+   "wrong_rate": 0.2222222222222222,
+   "abstain_rate": 0.4444444444444444,
+   "correct": 12,
+   "wrong": 8,
+   "abstain": 16,
+   "latency_median_ms": 747.8717090561986,
+   "latency_p90_ms": 1353.0966250691563,
+   "tokens_in": 26154,
+   "tokens_out": 8810,
+   "cost_usd_per_100_questions": 0.04134977777777778
+  },
+  "llm_context": {
+   "n": 36,
+   "accuracy": 0.9444444444444444,
+   "wrong_rate": 0.05555555555555555,
+   "abstain_rate": 0.0,
+   "correct": 34,
+   "wrong": 2,
+   "abstain": 0,
+   "latency_median_ms": 657.5087088858709,
+   "latency_p90_ms": 1111.3215000368655,
+   "tokens_in": 28504,
+   "tokens_out": 5919,
+   "cost_usd_per_100_questions": 0.037802249999999996
+  },
+  "interfaceflux": {
+   "n": 36,
+   "accuracy": 0.8333333333333334,
+   "wrong_rate": 0.0,
+   "abstain_rate": 0.16666666666666666,
+   "correct": 30,
+   "wrong": 0,
+   "abstain": 6,
+   "latency_median_ms": 2682.4441249482334,
+   "latency_p90_ms": 16861.62033304572,
+   "tokens_in": 70286,
+   "tokens_out": 9595,
+   "cost_usd_per_100_questions": 0.08335230555555556,
+   "intent_accuracy": 0.7222222222222222
+  },
+  "interfaceflux_v2": {
+   "n": 36,
+   "accuracy": 1.0,
+   "wrong_rate": 0.0,
+   "abstain_rate": 0.0,
+   "correct": 36,
+   "wrong": 0,
+   "abstain": 0,
+   "latency_median_ms": 2889.8206668673083,
+   "latency_p90_ms": 15860.8506671153,
+   "tokens_in": 92382,
+   "tokens_out": 6432,
+   "cost_usd_per_100_questions": 0.09736883333333332,
+   "intent_accuracy": 0.8888888888888888
+  },
+  "rules_gold": {
+   "n": 36,
+   "accuracy": 1.0,
+   "wrong_rate": 0.0,
+   "abstain_rate": 0.0,
+   "correct": 36,
+   "wrong": 0,
+   "abstain": 0,
+   "latency_median_ms": 0.9784160647541285,
+   "latency_p90_ms": 4.871417069807649,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd_per_100_questions": 0.0
+  }
+ },
+ "per_type": {
+  "llm_only": {
+   "clash": 0.0,
+   "prereq": 0.25,
+   "overlap": 0.25,
+   "offered": 0.0,
+   "deadline": 0.0,
+   "fulltime": 0.5,
+   "holds": 1.0,
+   "hours": 0.75,
+   "degree": 0.5
+  },
+  "llm_context": {
+   "clash": 0.8333333333333334,
+   "prereq": 0.75,
+   "overlap": 1.0,
+   "offered": 1.0,
+   "deadline": 1.0,
+   "fulltime": 1.0,
+   "holds": 1.0,
+   "hours": 1.0,
+   "degree": 1.0
+  },
+  "interfaceflux": {
+   "clash": 1.0,
+   "prereq": 0.5,
+   "overlap": 0.0,
+   "offered": 1.0,
+   "deadline": 1.0,
+   "fulltime": 1.0,
+   "holds": 1.0,
+   "hours": 1.0,
+   "degree": 1.0
+  },
+  "interfaceflux_v2": {
+   "clash": 1.0,
+   "prereq": 1.0,
+   "overlap": 1.0,
+   "offered": 1.0,
+   "deadline": 1.0,
+   "fulltime": 1.0,
+   "holds": 1.0,
+   "hours": 1.0,
+   "degree": 1.0
+  },
+  "rules_gold": {
+   "clash": 1.0,
+   "prereq": 1.0,
+   "overlap": 1.0,
+   "offered": 1.0,
+   "deadline": 1.0,
+   "fulltime": 1.0,
+   "holds": 1.0,
+   "hours": 1.0,
+   "degree": 1.0
+  }
+ }
+}

@@ -7,7 +7,7 @@
 
 InterfaceFlux is publicly deployed on Render.
 
-**Live Demo:** https://interfacedna.onrender.com
+**Live Demo:** https://interfaceflux.onrender.com
 
 The application uses synthetic student records and simulated
 academic actions. No real university records are modified.

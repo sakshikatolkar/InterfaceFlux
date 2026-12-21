@@ -18,7 +18,7 @@
 
 ## Checkpoint 4 — Final Deliverables
 
-- **Live Application:** https://interfacedna.onrender.com
+- **Live Application:** https://interfaceflux.onrender.com
 - **Final Report:** [FINAL_REPORT.md](docs/FINAL_REPORT.md)
 - **Architecture Diagram:** [architecture.png](docs/figures/architecture.png)
 - **Study Materials:** [Study Protocol](docs/study_materials/protocol.md) · [Tasks](docs/study_materials/tasks.md) · [Consent](docs/study_materials/consent_form.md) · [Questionnaires](docs/study_materials/questionnaires.md) · [Interview questions](docs/study_materials/interview_questions.md)
@@ -26,7 +26,7 @@
 - **Interviews:** [Transcripts and coded responses](docs/study_materials/interviews/README.md)
 - **Track B Benchmark and Ablation:** [Results](docs/study_materials/benchmark/RESULTS.md) · [Method and how to rerun](docs/study_materials/benchmark/README.md)
 - **Figures:** [docs/figures/](docs/figures/) (study charts, benchmark accuracy, latency and cost, architecture)
-- **Comparison page in the app:** https://interfacedna.onrender.com/#/compare
+- **Comparison page in the app:** https://interfaceflux.onrender.com/#/compare
 - **Installation Instructions:** [INSTALL.md](app/INSTALL.md)
 - **Automated Tests:** 65 tests (`python -m pytest tests -q`)
 

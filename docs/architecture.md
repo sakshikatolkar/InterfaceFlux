@@ -1,6 +1,6 @@
 # InterfaceFlux — Checkpoint 3 Architecture and Data Flow
 
-**Project:** InterfaceFlux | **Team:** Aabha Borle, Sakshi Katolkar, Anisha Kango  
+**Project:** InterfaceFlux | **Team:** Sakshi Katolkar, Aabha Borle, Anisha Kango  
 **Snapshot:** November 6, 2026 | **Status:** Documented from the `live_demo` application source; flows verified live against Groq and in the browser.
 
 ## System summary

@@ -1,6 +1,6 @@
 # InterfaceFlux: Comprehensive Evaluation and Final Report
 
-**Authors:** Aabha Borle, Sakshi Katolkar, Anisha Kango  
+**Authors:** Sakshi Katolkar, Aabha Borle, Anisha Kango  
 **University:** University of Illinois Urbana-Champaign
 
 ### Live Application

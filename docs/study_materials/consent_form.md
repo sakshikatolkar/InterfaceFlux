@@ -1,6 +1,6 @@
 # Participant Information and Consent — InterfaceFlux Usability Study (draft)
 
-**Study team:** InterfaceFlux, University of Illinois Urbana-Champaign, IS 492 course project. **Researchers:** Aabha Borle, Sakshi Katolkar, Anisha Kango. **Study purpose:** Compare how people complete fictional student-advising tasks using InterfaceFlux, ChatGPT and university websites.
+**Study team:** InterfaceFlux, University of Illinois Urbana-Champaign, IS 492 course project. **Researchers:** Sakshi Katolkar, Aabha Borle, Anisha Kango. **Study purpose:** Compare how people complete fictional student-advising tasks using InterfaceFlux, ChatGPT and university websites.
 
 **What you will do:** If you agree, you will complete approximately 12 short tasks across the three methods, answer usability and confidence questions, and share optional comments in an interview. Estimated total 40–60 minutes. We will time each task and note task outcomes and mistakes. All student records in the tasks are made up. You must **not** enter real grades, records, passwords, IDs or private data into any tool.
 

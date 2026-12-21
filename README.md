@@ -2,6 +2,8 @@
 
 ### Goal-Adaptive Interfaces for Complex Digital Systems
 
+**Live app:** https://interfaceflux.onrender.com
+
 **InterfaceFlux** is a Generative AI system that transforms a user's natural-language goal into a focused, task-specific interface and brings together the information, warnings, policies, and actions that actually matter for that task.
 
 ## Team Members
